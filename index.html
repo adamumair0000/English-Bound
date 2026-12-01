@@ -1,11 +1,1813 @@
-chat , create me an english game. My Game Blueprint English Skill
+nter -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Orbitron:wght@600;700;800;900&display=swap"<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Grand Prix Ink: Relationship Circuit | Form 5 English Writing</title>
+    <!-- Tailwind CSS -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Orbitron (Racing Telemetry) & I rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #090d16;
+            color: #f8fafc;
+            overflow-x: hidden;
+            user-select: none;
+            -webkit-user-select: none;
+        }
+        .font-racing {
+            font-family: 'Orbitron', sans-serif;
+        }
+        .carbon-bg {
+            background-color: #0f172a;
+            background-image: 
+                radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0),
+                radial-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 0);
+            background-size: 20px 20px;
+            background-position: 0 0, 10px 10px;
+        }
+        .f1-panel {
+            background: rgba(15, 23, 42, 0.92);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(148, 163, 184, 0.22);
+            box-shadow: 0 20px 40px -10px rgba(0, 0, 0, 0.7);
+        }
+        .btn-throttle {
+            background: linear-gradient(135deg, #ef4444 0%, #b91c1c 100%);
+            box-shadow: 0 4px 0 #7f1d1d, 0 10px 25px rgba(239, 68, 68, 0.4);
+            transition: all 0.14s ease;
+        }
+        .btn-throttle:hover:not(:disabled) {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 0 #7f1d1d, 0 14px 30px rgba(239, 68, 68, 0.55);
+        }
+        .btn-throttle:active:not(:disabled) {
+            transform: translateY(2px);
+            box-shadow: 0 2px 0 #7f1d1d;
+        }
+        .lane-card {
+            transition: all 0.18s ease;
+            border: 2px solid rgba(71, 85, 105, 0.6);
+            background: rgba(15, 23, 42, 0.85);
+        }
+        .lane-card-active {
+            border-color: #38bdf8 !important;
+            background: rgba(14, 116, 144, 0.35) !important;
+            box-shadow: 0 0 18px rgba(56, 189, 248, 0.35);
+            transform: translateY(-2px);
+        }
+        @keyframes slideUpFade {
+            from { opacity: 0; transform: translateY(14px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+        .animate-slide-up {
+            animation: slideUpFade 0.3s ease-out forwards;
+        }
+        /* Custom scrollbar for telemetry modals */
+        ::-webkit-scrollbar { width: 6px; }
+        ::-webkit-scrollbar-track { background: #0f172a; }
+        ::-webkit-scrollbar-thumb { background: #334155; border-radius: 9999px; }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col justify-between carbon-bg">
 
+    <!-- TOP F1 BROADCAST HEADER -->
+    <header class="w-full max-w-6xl mx-auto px-3 sm:px-6 pt-3 pb-2 flex items-center justify-between z-20">
+        <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-red-600 to-amber-500 flex items-center justify-center shadow-lg border border-white/20">
+                <!-- Formula Wing / Checkered Emblem -->
+                <svg class="w-6 h-6 text-white" fill="none" stroke="currentColor" stroke-width="2.2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M3 13.5l4.5-4.5h9L21 13.5M5 17h14M8 9V6h8v3M6 17v2m12-2v2" />
+                </svg>
+            </div>
+            <div>
+                <div class="flex items-center gap-2">
+                    <span class="font-racing font-black text-base sm:text-xl tracking-wider text-white">GRAND PRIX INK</span>
+                    <span class="hidden sm:inline-block px-2 py-0.5 text-[10px] font-racing font-bold uppercase bg-red-600 text-white rounded">SPM F5</span>
+                </div>
+                <span class="text-xs text-slate-400 font-medium block">Relationship Circuit • Monoposto Writing Edition</span>
+            </div>
+        </div>
 
+        <div class="flex items-center gap-2 sm:gap-3">
+            <!-- Audio Toggle -->
+            <button id="audioToggleBtn" onclick="toggleAudio()" title="Toggle Engine & Telemetry Audio"
+                class="p-2.5 rounded-xl bg-slate-800/90 hover:bg-slate-700 border border-slate-700 text-slate-200 transition cursor-pointer">
+                <svg id="audioOnIcon" class="w-5 h-5 text-emerald-400" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M19.114 5.636a9 9 0 010 12.728M16.463 8.288a5.25 5.25 0 010 7.424M6.75 8.25l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                </svg>
+                <svg id="audioOffIcon" class="w-5 h-5 hidden text-slate-500" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                    <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 9.75L19.5 12m0 0l2.25 2.25M19.5 12l2.25-2.25M19.5 12l-2.25 2.25m-10.5-6l4.72-4.72a.75.75 0 011.28.53v15.88a.75.75 0 01-1.28.53l-4.72-4.72H4.51c-.88 0-1.704-.507-1.938-1.354A9.01 9.01 0 012.25 12c0-.83.112-1.633.322-2.396C2.806 8.756 3.63 8.25 4.51 8.25H6.75z" />
+                </svg>
+            </button>
 
- Writing
-Topic : Personal Relationship
-Target player: Form 5 students
-Game type : Multiple choice                                                                                                                    
-Number of tasks : 10-20
-What will players do : Player will log in their username. Read the task, answer the question given.
-How will the game give feedback: Correct vs incorrect answers and overall ranking from existed users.
+            <!-- Championship Standings Button -->
+            <button onclick="openLeaderboardModal()"
+                class="flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-300 font-racing font-bold text-xs sm:text-sm transition cursor-pointer">
+                <span>🏆</span>
+                <span>STANDINGS</span>
+            </button>
+        </div>
+    </header>
+
+    <!-- MAIN CONTENT VIEWPORT -->
+    <main class="w-full max-w-6xl mx-auto px-3 sm:px-6 py-2 flex-grow flex items-center justify-center">
+
+        <!-- ======================================================================
+             SCREEN 1: DRIVER PADDOCK (LOGIN & CAR LIVERY SETUP)
+             ====================================================================== -->
+        <section id="paddockScreen" class="w-full max-w-2xl f1-panel rounded-3xl p-6 sm:p-9 animate-slide-up">
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center gap-2 px-3.5 py-1 rounded-full bg-red-500/20 border border-red-500/40 text-red-300 font-racing text-xs font-bold tracking-wider mb-3">
+                    <span>DRIVER PADDOCK</span>
+                    <span>•</span>
+                    <span>15 LAPS / WRITING GATES</span>
+                </div>
+                <h1 class="font-racing text-2xl sm:text-4xl font-black text-white tracking-tight mb-2">
+                    RELATIONSHIP <span class="text-transparent bg-clip-text bg-gradient-to-r from-red-500 via-amber-400 to-teal-400">CIRCUIT GP</span>
+                </h1>
+                <p class="text-slate-300 text-sm sm:text-base max-w-xl mx-auto">
+                    Steer your Monoposto Formula car into the right highway lane (<strong class="text-white">A, B, C, or D</strong>) in the middle of the road to master Form 5 English Writing on Personal Relationships!
+                </p>
+            </div>
+
+            <!-- Inline Error Banner -->
+            <div id="loginErrorBox" class="hidden mb-4 p-3 rounded-xl bg-red-950/80 border border-red-500 text-red-200 text-sm font-semibold flex items-center gap-2">
+                <span>⚠️</span>
+                <span>Please enter your Driver Name before hitting the track!</span>
+            </div>
+
+            <form onsubmit="startRace(event)" class="space-y-5">
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <!-- Driver Name -->
+                    <div>
+                        <label for="driverNameInput" class="block font-racing text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            Driver Name (Username) <span class="text-red-400">*</span>
+                        </label>
+                        <input type="text" id="driverNameInput" maxlength="16" placeholder="e.g., Aiman_5S1" autocomplete="off"
+                            class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border-2 border-slate-700 focus:border-red-500 outline-none text-white font-bold placeholder:font-normal placeholder:text-slate-500 transition">
+                    </div>
+
+                    <!-- Form 5 Team / Class -->
+                    <div>
+                        <label for="teamSelect" class="block font-racing text-xs font-bold uppercase tracking-wider text-slate-300 mb-1.5">
+                            Form 5 Racing Team
+                        </label>
+                        <select id="teamSelect"
+                            class="w-full px-4 py-3 rounded-xl bg-slate-900/90 border-2 border-slate-700 focus:border-red-500 outline-none text-white font-semibold transition">
+                            <option value="5 Sains 1">5 Sains 1</option>
+                            <option value="5 Sains 2">5 Sains 2</option>
+                            <option value="5 Akaun">5 Akaun</option>
+                            <option value="5 Bestari">5 Bestari</option>
+                            <option value="5 Kemanusiaan">5 Kemanusiaan</option>
+                        </select>
+                    </div>
+                </div>
+
+                <!-- Formula Car Livery Picker -->
+                <div>
+                    <label class="block font-racing text-xs font-bold uppercase tracking-wider text-slate-300 mb-2">
+                        Select Monoposto Car Livery
+                    </label>
+                    <div id="liveryPicker" class="grid grid-cols-2 sm:grid-cols-5 gap-2.5">
+                        <button type="button" data-color="#ef4444" data-accent="#991b1b" data-name="Crimson Red" onclick="selectLivery(this)"
+                            class="livery-opt p-2.5 rounded-xl border-2 border-red-500 bg-red-500/20 flex flex-col items-center gap-1 transition cursor-pointer">
+                            <span class="w-7 h-3.5 rounded-full bg-red-500 border border-white/40 shadow"></span>
+                            <span class="text-[11px] font-bold text-white">Crimson Red</span></button>
+                        <button type="button" data-color="#f97316" data-accent="#9a3412" data-name="Papaya Orange" onclick="selectLivery(this)"
+                            class="livery-opt p-2.5 rounded-xl border-2 border-slate-700 bg-slate-900/70 hover:border-slate-500 flex flex-col items-center gap-1 transition cursor-pointer">
+                            <span class="w-7 h-3.5 rounded-full bg-orange-500 border border-white/40 shadow"></span>
+                            <span class="text-[11px] font-bold text-slate-300">Papaya Orange</span>
+                        </button>
+                        <button type="button" data-color="#14b8a6" data-accent="#115e59" data-name="Petronas Teal" onclick="selectLivery(this)"
+                            class="livery-opt p-2.5 rounded-xl border-2 border-slate-700 bg-slate-900/70 hover:border-slate-500 flex flex-col items-center gap-1 transition cursor-pointer">
+                            <span class="w-7 h-3.5 rounded-full bg-teal-500 border border-white/40 shadow"></span>
+                            <span class="text-[11px] font-bold text-slate-300">Petronas Teal</span>
+                        </button>
+                        <button type="button" data-color="#3b82f6" data-accent="#1e40af" data-name="Royal Blue" onclick="selectLivery(this)"
+                            class="livery-opt p-2.5 rounded-xl border-2 border-slate-700 bg-slate-900/70 hover:border-slate-500 flex flex-col items-center gap-1 transition cursor-pointer">
+                            <span class="w-7 h-3.5 rounded-full bg-blue-500 border border-white/40 shadow"></span>
+                            <span class="text-[11px] font-bold text-slate-300">Royal Blue</span>
+                        </button>
+                        <button type="button" data-color="#eab308" data-accent="#854d0e" data-name="Racing Yellow" onclick="selectLivery(this)"
+                            class="livery-opt col-span-2 sm:col-span-1 p-2.5 rounded-xl border-2 border-slate-700 bg-slate-900/70 hover:border-slate-500 flex flex-col items-center gap-1 transition cursor-pointer">
+                            <span class="w-7 h-3.5 rounded-full bg-yellow-400 border border-white/40 shadow"></span>
+                            <span class="text-[11px] font-bold text-slate-300">Racing Yellow</span>
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Launch Race Button -->
+                <button type="submit" class="w-full btn-throttle text-white font-racing font-black text-base sm:text-lg py-4 rounded-2xl flex items-center justify-center gap-3 tracking-wider cursor-pointer">
+                    <span>LIGHTS OUT &amp; AWAY WE GO!</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                </button>
+            </form>
+
+            <!-- Top 5 Circuit Leaderboard Preview -->
+            <div class="mt-6 pt-5 border-t border-slate-800">
+                <div class="flex items-center justify-between mb-2.5">
+                    <span class="font-racing text-xs font-bold uppercase tracking-wider text-amber-400">🏁 Top 5 Circuit Leaderboard</span>
+                    <button type="button" onclick="openLeaderboardModal()" class="text-xs font-semibold text-sky-400 hover:underline cursor-pointer">Full Grid &rarr;</button>
+                </div>
+                <div id="paddockTop5List" class="grid grid-cols-1 sm:grid-cols-5 gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             SCREEN 2: MONOPOSTO FORMULA RACING ARENA (CANVAS + TELEMETRY HUD)
+             ====================================================================== -->
+        <section id="raceScreen" class="hidden w-full flex flex-col gap-3 animate-slide-up">
+
+            <!-- TOP TELEMETRY & QUESTION RADIO PANEL -->
+            <div class="f1-panel rounded-2xl p-3.5 sm:p-4 border-l-4 border-red-500">
+                <!-- Telemetry Bar: Driver, Lap, Speed, Points, Read Mode -->
+                <div class="flex flex-wrap items-center justify-between gap-2 pb-2.5 mb-2.5 border-b border-slate-800">
+                    <div class="flex items-center gap-2">
+                        <span id="hudCarDot" class="w-3.5 h-3.5 rounded-full bg-red-500 inline-block shadow"></span>
+                        <span id="hudDriverName" class="font-racing font-bold text-xs sm:text-sm text-white">DRIVER</span>
+                        <span id="hudTeamBadge" class="text-[11px] px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-semibold">5 Sains 1</span>
+                        <span id="hudSkillBadge" class="hidden md:inline-block text-[11px] px-2.5 py-0.5 rounded bg-teal-950 border border-teal-700 text-teal-300 font-semibold">Tone &amp; Register</span>
+                    </div>
+
+                    <div class="flex items-center gap-2 sm:gap-3">
+                        <!-- Read Mode / Brake Toggle -->
+                        <button type="button" id="readModeBtn" onclick="toggleReadMode()"
+                            class="px-2.5 py-1 rounded-lg bg-amber-500/20 hover:bg-amber-500/30 border border-amber-400/50 text-amber-300 font-racing font-bold text-[11px] sm:text-xs flex items-center gap-1.5 transition cursor-pointer">
+                            <span id="readModeIcon">⏸️</span>
+                            <span id="readModeText">BRAKE / READ</span>
+                        </button>
+
+                        <div class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 font-racing text-xs font-bold text-sky-400">
+                            LAP <span id="hudLapText">1/15</span>
+                        </div>
+                        <div class="px-2.5 py-1 rounded-lg bg-slate-800 border border-slate-700 font-racing text-xs font-bold text-amber-400">
+                            🔥 <span id="hudStreakText">0</span>
+                        </div>
+                        <div class="px-3 py-1 rounded-lg bg-red-600 font-racing text-xs sm:text-sm font-black text-white shadow">
+                            <span id="hudPointsText">0</span> PTS
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Scenario & Question Text -->
+                <div class="mb-3">
+                    <p id="raceScenarioText" class="text-xs sm:text-sm text-sky-300 font-medium mb-1">
+                        Scenario context...
+                    </p>
+                    <h2 id="raceQuestionText" class="text-sm sm:text-base md:text-lg font-extrabold text-white leading-snug">
+                        Question prompt...
+                    </h2>
+                </div>
+
+                <!-- 4 Lane Answer Legend Cards (Clickable to Steer Directly into Lane!) -->
+                <div id="laneLegendGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-2">
+                    <!-- Populated via JS -->
+                </div>
+            </div>
+
+            <!-- 3D / PSEUDO-3D MONOPOSTO ROAD CANVAS -->
+            <div class="relative w-full rounded-2xl overflow-hidden border-2 border-slate-700 shadow-2xl bg-slate-950" style="height: clamp(270px, 44vh, 410px);">
+                <canvas id="raceCanvas" class="w-full h-full block"></canvas>
+
+                <!-- Floating Speedometer & Gate Distance Overlay -->
+                <div class="absolute top-3 left-3 flex items-center gap-2 pointer-events-none">
+                    <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 border border-slate-700/80 backdrop-blur-sm">
+                        <span class="block text-[9px] font-racing text-slate-400 uppercase">SPEED</span>
+                        <span id="hudSpeedKmh" class="font-racing text-sm sm:text-base font-black text-emerald-400">285 KM/H</span>
+                    </div>
+                    <div class="px-3 py-1.5 rounded-xl bg-slate-950/80 border border-slate-700/80 backdrop-blur-sm">
+                        <span class="block text-[9px] font-racing text-slate-400 uppercase">TARGET LANE</span>
+                        <span id="hudCurrentLane" class="font-racing text-sm sm:text-base font-black text-sky-400">LANE A</span>
+                    </div>
+                </div>
+
+                <!-- Read Mode Paused Banner Overlay -->
+                <div id="readModeOverlay" class="hidden absolute inset-0 bg-slate-950/55 backdrop-blur-[2px] flex flex-col items-center justify-center p-4 text-center">
+                    <div class="px-5 py-3 rounded-2xl bg-slate-900/95 border border-amber-400/60 shadow-xl max-w-md">
+                        <span class="font-racing text-amber-400 font-bold text-sm block mb-1">⏸️ PIT LIMITER / READ MODE ACTIVE</span>
+                        <p class="text-xs text-slate-300 mb-3">Take your time reading the question &amp; 4 lane options above. Choose a lane or resume throttle when ready!</p>
+                        <button type="button" onclick="toggleReadMode()" class="px-4 py-2 rounded-xl bg-emerald-600 hover:bg-emerald-500 text-white font-racing font-bold text-xs cursor-pointer">
+                            ▶️ RESUME FULL THROTTLE
+                        </button>
+                    </div>
+                </div>
+            </div>
+
+            <!-- BOTTOM STEERING & BOOST CONTROLS (Touch & Desktop Friendly) -->
+            <div class="grid grid-cols-3 gap-2.5 sm:gap-4">
+                <button type="button" id="steerLeftBtn" onclick="steerLeft()"
+                    class="py-3.5 sm:py-4 rounded-2xl bg-slate-800/95 hover:bg-slate-700 active:bg-sky-700 border-2 border-slate-600 text-white font-racing font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg transition cursor-pointer">
+                    <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M15.75 19.5L8.25 12l7.5-7.5" />
+                    </svg>
+                    <span>STEER LEFT</span>
+                </button>
+
+                <button type="button" id="boostGateBtn" onclick="triggerNitroCommit()"
+                    class="py-3.5 sm:py-4 rounded-2xl bg-gradient-to-r from-emerald-600 to-teal-600 hover:from-emerald-500 hover:to-teal-500 active:scale-95 border-2 border-emerald-400/60 text-white font-racing font-black text-xs sm:text-base flex items-center justify-center gap-1.5 shadow-lg transition cursor-pointer">
+                    <span>⚡</span>
+                    <span>LOCK LANE / NITRO</span>
+                </button>
+
+                <button type="button" id="steerRightBtn" onclick="steerRight()"
+                    class="py-3.5 sm:py-4 rounded-2xl bg-slate-800/95 hover:bg-slate-700 active:bg-sky-700 border-2 border-slate-600 text-white font-racing font-extrabold text-sm sm:text-base flex items-center justify-center gap-2 shadow-lg transition cursor-pointer">
+                    <span>STEER RIGHT</span>
+                    <svg class="w-5 h-5 text-sky-400" fill="none" stroke="currentColor" stroke-width="3" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 4.5l7.5 7.5-7.5 7.5" />
+                    </svg>
+                </button>
+            </div>
+        </section>
+
+        <!-- ======================================================================
+             SCREEN 3: POST-RACE CHAMPIONSHIP PODIUM & LEADERBOARD
+             ====================================================================== -->
+        <section id="podiumScreen" class="hidden w-full max-w-3xl f1-panel rounded-3xl p-6 sm:p-9 animate-slide-up">
+            <div class="text-center mb-6">
+                <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-amber-500/20 border border-amber-400/50 text-amber-300 font-racing text-xs font-bold tracking-wider mb-3">
+                    <span>🏁 CHEQUERED FLAG</span>
+                    <span>•</span>
+                    <span id="podiumTitleBadge">WORLD CHAMPION WRITER</span>
+                </div>
+                <h2 class="font-racing text-2xl sm:text-4xl font-black text-white mb-1">
+                    RACE COMPLETE, <span id="podiumDriverName" class="text-red-400">DRIVER</span>!
+                </h2>
+                <p class="text-slate-300 text-sm">
+                    Official FIA / SPM English Writing Championship Standings
+                </p>
+            </div>
+
+            <!-- Telemetry Summary Cards -->
+            <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 mb-6">
+                <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 text-center">
+                    <span class="block font-racing text-[10px] text-slate-400 uppercase mb-1">CHAMPIONSHIP PTS</span>
+                    <span id="finalPointsVal" class="font-racing text-2xl sm:text-3xl font-black text-white">0</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 text-center">
+                    <span class="block font-racing text-[10px] text-slate-400 uppercase mb-1">ACCURACY</span>
+                    <span id="finalAccuracyVal" class="font-racing text-2xl sm:text-3xl font-black text-emerald-400">0%</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 text-center">
+                    <span class="block font-racing text-[10px] text-slate-400 uppercase mb-1">GRID POSITION</span>
+                    <span id="finalRankVal" class="font-racing text-2xl sm:text-3xl font-black text-amber-400">#1</span>
+                </div>
+                <div class="p-4 rounded-2xl bg-slate-900/90 border border-slate-700 text-center">
+                    <span class="block font-racing text-[10px] text-slate-400 uppercase mb-1">FASTEST STREAK</span>
+                    <span id="finalStreakVal" class="font-racing text-2xl sm:text-3xl font-black text-sky-400">0🔥</span>
+                </div>
+            </div>
+
+            <!-- Overall Championship Leaderboard -->
+            <div class="mb-6">
+                <div class="flex items-center justify-between mb-2.5">
+                    <h3 class="font-racing font-bold text-sm sm:text-base text-white flex items-center gap-2">
+                        <span>🏆</span>
+                        <span>FORM 5 CHAMPIONSHIP STANDINGS</span>
+                    </h3>
+                    <span class="text-xs text-slate-400">Live Circuit Timing</span>
+                </div>
+                <div class="rounded-2xl border border-slate-700 overflow-hidden bg-slate-900/90">
+                    <div class="max-h-64 overflow-y-auto">
+                        <table class="w-full text-left border-collapse">
+                            <thead class="bg-slate-800 text-slate-300 font-racing text-[11px] uppercase tracking-wider sticky top-0">
+                                <tr>
+                                    <th class="py-2.5 px-4 w-16">POS</th>
+                                    <th class="py-2.5 px-4">DRIVER / TEAM</th>
+                                    <th class="py-2.5 px-4 hidden sm:table-cell">ACCURACY</th>
+                                    <th class="py-2.5 px-4 text-right">POINTS</th>
+                                </tr>
+                            </thead>
+                            <tbody id="podiumLeaderboardBody" class="divide-y divide-slate-800 text-sm">
+                                <!-- Populated via JS -->
+                            </tbody>
+                        </table>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Podium Action Buttons -->
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-3">
+                <button type="button" onclick="openReviewModal()"
+                    class="w-full sm:w-auto px-5 py-3.5 rounded-2xl bg-teal-600 hover:bg-teal-500 text-white font-racing font-bold text-xs sm:text-sm flex items-center justify-center gap-2 shadow-lg transition cursor-pointer">
+                    <span>📋</span>
+                    <span>FULL TELEMETRY ANSWER REVIEW</span>
+                </button>
+                <button type="button" onclick="raceAgainSameDriver()"
+                    class="w-full sm:w-auto btn-throttle text-white font-racing font-bold text-xs sm:text-sm px-6 py-3.5 rounded-2xl flex items-center justify-center gap-2 cursor-pointer">
+                    <span>🔄</span>
+                    <span>RACE AGAIN</span>
+                </button>
+                <button type="button" onclick="returnToPaddock()"
+                    class="w-full sm:w-auto px-5 py-3.5 rounded-2xl bg-slate-800 hover:bg-slate-700 border border-slate-600 text-slate-200 font-racing font-bold text-xs sm:text-sm transition cursor-pointer">
+                    CHANGE DRIVER
+                </button>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ==========================================================================
+         PIT WALL TELEMETRY FEEDBACK MODAL (Appears immediately after driving through gate)
+         ========================================================================== -->
+    <div id="pitWallModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-md flex items-center justify-center p-3 sm:p-5">
+        <div id="pitWallCard" class="w-full max-w-2xl rounded-3xl p-5 sm:p-7 border-2 shadow-2xl animate-slide-up max-h-[92vh] overflow-y-auto">
+            <!-- Status Banner -->
+            <div class="flex items-center justify-between gap-3 pb-3 mb-4 border-b border-white/15">
+                <div class="flex items-center gap-3">
+                    <div id="pitStatusIcon" class="w-11 h-11 rounded-2xl flex items-center justify-center font-racing font-black text-2xl text-white shadow-lg">
+                        ✓
+                    </div>
+                    <div>
+                        <span class="font-racing text-[11px] uppercase tracking-widest opacity-80 block">PIT WALL TELEMETRY</span>
+                        <h3 id="pitStatusTitle" class="font-racing font-black text-xl sm:text-2xl text-white">CORRECT GATE!</h3>
+                    </div>
+                </div>
+                <div id="pitPointsPill" class="px-3.5 py-1.5 rounded-xl font-racing font-black text-sm sm:text-base shadow">
+                    +100 PTS
+                </div>
+            </div>
+
+            <!-- Player Choice vs Exact Correct Answer -->
+            <div class="space-y-2.5 mb-4">
+                <div id="playerChoiceBox" class="p-3 rounded-xl bg-black/30 border border-white/10 text-xs sm:text-sm">
+                    <span class="font-racing text-[10px] uppercase tracking-wider opacity-75 block mb-0.5">YOUR LANE CHOICE:</span>
+                    <span id="playerChoiceText" class="font-bold">Lane A</span>
+                </div>
+
+                <div class="p-3.5 rounded-xl bg-emerald-950/90 border-2 border-emerald-400 text-emerald-100 text-xs sm:text-sm shadow-inner">
+                    <span class="font-racing text-[10px] uppercase tracking-wider text-emerald-300 block mb-0.5">✅ EXACT CORRECT ANSWER:</span>
+                    <span id="exactCorrectText" class="font-extrabold text-white text-sm sm:text-base">Option B</span>
+                </div>
+            </div>
+
+            <!-- SPM Writing Explanation -->
+            <div class="p-3.5 rounded-xl bg-slate-900/90 border border-slate-700 mb-4">
+                <span class="font-racing text-[10px] uppercase tracking-wider text-sky-400 block mb-1">📘 SPM WRITING RULE &amp; EXPLANATION</span>
+                <p id="pitExplanationText" class="text-slate-200 text-xs sm:text-sm leading-relaxed">
+                    Explanation text...
+                </p>
+            </div>
+
+            <!-- Interactive Ask Gemini Race Engineer -->
+            <div class="mb-5">
+                <button type="button" id="askGeminiEngineerBtn" onclick="askGeminiRaceEngineer()"
+                    class="w-full sm:w-auto px-4 py-2.5 rounded-xl bg-gradient-to-r from-indigo-600 via-purple-600 to-sky-600 hover:from-indigo-500 hover:to-sky-500 text-white font-racing font-bold text-xs flex items-center justify-center gap-2 shadow-lg transition cursor-pointer">
+                    <span>🎧</span>
+                    <span>ASK GEMINI RACE ENGINEER (SPM TIP &amp; EXAMPLE)</span>
+                </button>
+
+                <!-- Loading Spinner -->
+                <div id="geminiEngineerLoading" class="hidden mt-3 flex items-center gap-2.5 text-xs font-semibold text-sky-300">
+                    <svg class="animate-spin h-4 w-4 text-sky-400" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24">
+                        <circle class="opacity-25" cx="12" cy="12" r="10" stroke="currentColor" stroke-width="4"></circle>
+                        <path class="opacity-75" fill="currentColor" d="M4 12a8 8 0 018-8V0C5.373 0 0 5.373 0 12h4zm2 5.291A7.962 7.962 0 014 12H0c0 3.042 1.135 5.824 3 7.938l3-2.647z"></path>
+                    </svg>
+                    <span>Radioing Gemini Race Engineer in the pit lane...</span>
+                </div>
+
+                <!-- Engineer Radio Response -->
+                <div id="geminiEngineerBox" class="hidden mt-3 p-3.5 rounded-xl bg-indigo-950/90 border border-indigo-400/60 text-indigo-100 text-xs sm:text-sm leading-relaxed">
+                    <span class="font-racing text-[10px] uppercase tracking-wider text-indigo-300 block mb-1">🎧 GEMINI RACE ENGINEER RADIO:</span>
+                    <div id="geminiEngineerText"></div>
+                </div>
+            </div>
+
+            <!-- Resume Driving Button -->
+            <div class="flex justify-end">
+                <button type="button" id="driveNextLapBtn" onclick="resumeNextLap()"
+                    class="w-full sm:w-auto btn-throttle text-white font-racing font-black text-xs sm:text-sm px-7 py-3.5 rounded-2xl flex items-center justify-center gap-2 tracking-wider cursor-pointer">
+                    <span id="driveNextLapLabel">DRIVE NEXT LAP (NEXT QUESTION)</span>
+                    <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" d="M13.5 4.5L21 12m0 0l-7.5 7.5M21 12H3" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         STANDALONE CHAMPIONSHIP STANDINGS MODAL
+         ========================================================================== -->
+    <div id="leaderboardModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="f1-panel rounded-3xl max-w-xl w-full p-6 animate-slide-up">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800">
+                <div class="flex items-center gap-2.5">
+                    <span class="text-2xl">🏆</span>
+                    <div>
+                        <h3 class="font-racing font-black text-lg text-white">FORM 5 CIRCUIT STANDINGS</h3>
+                        <p class="text-xs text-slate-400">Personal Relationships Writing Grand Prix</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeLeaderboardModal()" class="p-2 rounded-xl hover:bg-slate-800 text-slate-400 hover:text-white cursor-pointer">✕</button>
+            </div>
+
+            <div class="rounded-2xl border border-slate-800 overflow-hidden mb-5 bg-slate-900/90">
+                <div class="max-h-80 overflow-y-auto">
+                    <table class="w-full text-left border-collapse">
+                        <thead class="bg-slate-800 text-slate-300 font-racing text-[11px] uppercase sticky top-0">
+                            <tr>
+                                <th class="py-2.5 px-4 w-14">POS</th>
+                                <th class="py-2.5 px-4">DRIVER</th>
+                                <th class="py-2.5 px-4">ACCURACY</th>
+                                <th class="py-2.5 px-4 text-right">POINTS</th>
+                            </tr>
+                        </thead>
+                        <tbody id="modalLeaderboardBody" class="divide-y divide-slate-800 text-sm">
+                            <!-- Populated via JS -->
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <div class="flex justify-end">
+                <button type="button" onclick="closeLeaderboardModal()" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-racing font-bold text-xs cursor-pointer">
+                    CLOSE STANDINGS
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==========================================================================
+         FULL TELEMETRY ANSWER REVIEW MODAL
+         ========================================================================== -->
+    <div id="reviewModal" class="hidden fixed inset-0 z-50 bg-slate-950/80 backdrop-blur-sm flex items-center justify-center p-4">
+        <div class="f1-panel rounded-3xl max-w-2xl w-full p-6 flex flex-col max-h-[88vh] animate-slide-up">
+            <div class="flex items-center justify-between pb-3 mb-4 border-b border-slate-800 shrink-0">
+                <div class="flex items-center gap-2.5">
+                    <span class="text-2xl">📋</span>
+                    <div>
+                        <h3 class="font-racing font-black text-lg text-white">FULL TELEMETRY ANSWER REVIEW</h3>
+                        <p class="text-xs text-slate-400">All 15 Form 5 Writing Gates &amp; Model Answers</p>
+                    </div>
+                </div>
+                <button type="button" onclick="closeReviewModal()" class="p-2 rounded-xl hover:bg-slate-800 text-slate-400 hover:text-white cursor-pointer">✕</button>
+            </div><div id="reviewListContainer" class="overflow-y-auto space-y-3 pr-1 flex-grow">
+                <!-- Populated via JS -->
+            </div>
+
+            <div class="flex justify-end pt-4 mt-4 border-t border-slate-800 shrink-0">
+                <button type="button" onclick="closeReviewModal()" class="px-5 py-2.5 rounded-xl bg-red-600 hover:bg-red-500 text-white font-racing font-bold text-xs cursor-pointer">
+                    CLOSE TELEMETRY
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        /* ==========================================================================
+           1. ALL 15 FORM 5 ENGLISH WRITING QUESTIONS (Personal Relationships)
+           ========================================================================== */
+        const WRITING_GATES = [
+            {
+                id: 1,
+                skill: "Tone & Register",
+                scenario: "Informal email to your best friend who just moved to a new school and feels lonely.",
+                question: "Which opening sentence sets the most appropriate tone?",
+                shortLabels: ["Formal sympathy", "Hey Amir! Warm check-in", "To whom it may concern", "Dear Amir, attached..."],
+                options: [
+                    "I am writing to formally express my sympathy regarding your current relocation.",
+                    "Hey Amir! I’ve been thinking about you—how are you settling into the new school?",
+                    "To whom it may concern, moving to a different institution can be challenging.",
+                    "Dear Amir, please find attached my thoughts on making new acquaintances."
+                ],
+                correctIndex: 1,
+                explanation: "Informal emails to close friends require a warm, conversational, and empathetic tone rather than stiff, formal language."
+            },
+            {
+                id: 2,
+                skill: "Tone & Register",
+                scenario: "Your cousin argued with her parents over her career choice and asked for your advice.",
+                question: "Which sentence offers constructive, mature advice?",
+                shortLabels: ["Ignore them completely", "Yell back at them", "Sit down & explain calmly", "No point talking to them"],
+                options: [
+                    "Just ignore them and do whatever you want; it’s your life anyway.",
+                    "You should yell back so they finally understand that you are grown up.",
+                    "Why don’t you sit down with them calmly and explain your passion using clear examples?",
+                    "Parents never understand teenagers, so there is no point in talking to them."
+                ],
+                correctIndex: 2,
+                explanation: "Good advisory writing uses polite modal structures (\"Why don't you...\") and promotes constructive communication."
+            },
+            {
+                id: 3,
+                skill: "Tone & Register",
+                scenario: "You accidentally forgot your close friend’s birthday and want to write a sincere apology.",
+                question: "Which option is best?",
+                shortLabels: ["Sorry, I was super busy", "Don't be dramatic", "So sorry! Treat you lunch", "Apologize for oversight"],
+                options: [
+                    "Sorry I forgot your birthday, I was super busy with my own stuff.",
+                    "It’s just a birthday, so please don't be overly dramatic about it.",
+                    "I am so sorry I missed your birthday yesterday! You mean a lot to me—let me treat you to lunch this Friday.",
+                    "I apologize for the oversight regarding the date of your birth."
+                ],
+                correctIndex: 2,
+                explanation: "A sincere personal apology takes responsibility without making excuses and offers a warm gesture to mend the relationship."
+            },
+            {
+                id: 4,
+                skill: "Cohesive Devices",
+                scenario: "Argumentative essay: \"Teenagers often crave independence; __________, they still rely heavily on their parents for emotional support.\"",
+                question: "Choose the best linking word to complete the sentence:",
+                shortLabels: ["furthermore", "consequently", "nevertheless", "similarly"],
+                options: [
+                    "furthermore",
+                    "consequently",
+                    "nevertheless",
+                    "similarly"
+                ],
+                correctIndex: 2,
+                explanation: "\"Nevertheless\" effectively shows contrast between two opposing yet true ideas (craving independence vs. needing support)."
+            },
+            {
+                id: 5,
+                skill: "Cohesive Devices",
+                scenario: "Conflict resolution: \"__________ active listening builds trust, interrupting someone during an argument often escalates the conflict.\"",
+                question: "Complete the sentence about resolving misunderstandings among friends:",
+                shortLabels: ["Whereas", "Therefore", "Moreover", "Since"],
+                options: [
+                    "Whereas",
+                    "Therefore",
+                    "Moreover",
+                    "Since"
+                ],
+                correctIndex: 0,
+                explanation: "\"Whereas\" is used to compare and contrast two contrasting actions within a single complex sentence."
+            },
+            {
+                id: 6,
+                skill: "Cohesive Devices",
+                scenario: "Reflective essay: \"We drifted apart after entering different classes. __________, a chance encounter at the school library rekindled our friendship.\"",
+                question: "Choose the most appropriate transition phrase:",
+                shortLabels: ["In addition", "As a result", "Unexpectedly", "For instance"],
+                options: [
+                    "In addition",
+                    "As a result",
+                    "Unexpectedly",
+                    "For instance"
+                ],
+                correctIndex: 2,
+                explanation: "\"Unexpectedly\" smoothly signals a surprising turning point in a personal narrative."
+            },
+            {
+                id: 7,
+                skill: "Show, Don't Tell",
+                scenario: "Instead of telling the reader \"Sarah was nervous about apologizing to her sister,\" show her emotion vividly.",
+                question: "Which sentence best shows her emotion?",
+                shortLabels: ["Felt anxious and scared", "Palms sweating, rehearsing", "Nervous over broken mug", "Nervousness filled heart"],
+                options: [
+                    "Sarah felt very anxious and scared when she walked to her sister’s room.",
+                    "Sarah stood outside the bedroom door, her palms sweating as she rehearsed her apology for the tenth time.",
+                    "Sarah was nervous because she had broken her sister's favorite mug.",
+                    "Nervousness filled Sarah’s heart as she decided to say sorry."
+                ],
+                correctIndex: 1,
+                explanation: "Using physical details (sweating palms, rehearsing ten times) vividly illustrates nervousness without explicitly naming the emotion."
+            },
+            {
+                id: 8,
+                skill: "Show, Don't Tell",
+                scenario: "Describing strong camaraderie and unspoken trust between two lifelong friends.",
+                question: "Which sentence best shows strong camaraderie and trust?",
+                shortLabels: ["Very good friends always", "Handed tissue silently", "Supportive when Daniel sad", "Everyone knew great bond"],
+                options: [
+                    "They were very good friends who always helped each other in difficult times.",
+                    "Without a single word spoken, Maya handed Daniel a tissue and sat quietly beside him until his breathing steadied.",
+                    "Maya was a supportive friend whenever Daniel felt sad about his family problems.",
+                    "Everyone knew that Maya and Daniel had a great relationship."
+                ],
+                correctIndex: 1,
+                explanation: "Actions and unspoken understanding demonstrate deep friendship far more powerfully than general statements."
+            },
+            {
+                id: 9,
+                skill: "Show, Don't Tell",
+                scenario: "Weak sentence: \"My grandfather was happy to see me when I visited him during the holidays.\"",
+                question: "Improve this weak narrative sentence using sensory imagery:",
+                shortLabels: ["Extremely joyful arrival", "Eyes lit up, warm embrace", "Made him feel very happy", "Smiled happily, missed me"],
+                options: [
+                    "My grandfather was extremely joyful when I arrived at his house.",
+                    "As soon as I stepped onto the porch, my grandfather’s eyes lit up, crinkling at the corners as he pulled me into a warm embrace.",
+                    "Seeing me made my grandfather feel very happy during the school break.",
+                    "My grandfather smiled happily because he missed me a lot."
+                ],
+                correctIndex: 1,
+                explanation: "Sensory imagery (eyes lit up, crinkling at the corners, warm embrace) brings the emotional reunion to life."
+            },
+            {
+                id: 10,
+                skill: "Essay Structure",
+                scenario: "Writing a body paragraph on the impact of social media on teenage friendships.",
+                question: "Which sentence works best as a Topic Sentence?",
+                shortLabels: ["IG & TikTok are popular", "Connects vs weakens face-to-face", "Friend ignored me at lunch", "In conclusion, balance lives"],
+                options: [
+                    "Instagram and TikTok are very popular apps among Malaysian teenagers today.",
+                    "While social media helps friends stay connected across distances, excessive screen time can weaken face-to-face communication.",
+                    "Last week, my friend ignored me at lunch because he was scrolling on his phone.",
+                    "In conclusion, we should balance our online and offline lives."
+                ],
+                correctIndex: 1,
+                explanation: "A strong topic sentence clearly states the main idea of the paragraph without being overly narrow (an anecdote) or a concluding statement."
+            },
+            {
+                id: 11,skill: "Paragraph Cohesion",
+                scenario: "(1) Mutual respect is the cornerstone of any healthy relationship. (2) When friends respect each other's boundaries, conflicts are much easier to resolve. (3) Speaking of boundaries, Malaysia shares borders with Thailand, Indonesia, and Brunei. (4) Ultimately, valuing another person's feelings fosters lasting trust.",
+                question: "Identify which sentence does NOT belong (irrelevant detail):",
+                shortLabels: ["Sentence 1", "Sentence 2", "Sentence 3", "Sentence 4"],
+                options: [
+                    "Sentence 1",
+                    "Sentence 2",
+                    "Sentence 3",
+                    "Sentence 4"
+                ],
+                correctIndex: 2,
+                explanation: "Sentence 3 shifts off-topic to geographical borders, breaking the paragraph's unity on interpersonal boundaries."
+            },
+            {
+                id: 12,
+                skill: "Essay Structure",
+                scenario: "Concluding an SPM essay on \"How to Maintain Healthy Family Relationships\".",
+                question: "Which closing sentence best concludes the essay?",
+                shortLabels: ["That is all about families", "Live & eat dinner together", "Patience, communication & empathy", "Listen without questioning"],
+                options: [
+                    "That is all I have to say about families.",
+                    "Family members live in the same house and eat dinner together.",
+                    "By practicing patience, open communication, and empathy, families can turn everyday challenges into opportunities to grow closer.",
+                    "Therefore, teenagers should always listen to their parents without questioning them."
+                ],
+                correctIndex: 2,
+                explanation: "An effective conclusion synthesizes the main points of the essay and leaves a memorable, balanced final thought."
+            },
+            {
+                id: 13,
+                skill: "Vocabulary & Precision",
+                scenario: "\"Spreading rumors behind a friend’s back has a bad effect on trust within a peer group.\"",
+                question: "Choose the most precise word to replace \"bad\":",
+                shortLabels: ["naughty", "detrimental", "uncomfortable", "sad"],
+                options: [
+                    "naughty",
+                    "detrimental",
+                    "uncomfortable",
+                    "sad"
+                ],
+                correctIndex: 1,
+                explanation: "\"Detrimental\" is formal, precise, and elevates the vocabulary level for SPM essay writing."
+            },
+            {
+                id: 14,
+                skill: "Vocabulary & Precision",
+                scenario: "Describing a healthy friendship where both people give and receive equal emotional support.",
+                question: "Which phrase best describes this friendship?",
+                shortLabels: ["One-sided acquaintance", "A reciprocal bond", "Superficial connection", "Fleeting encounter"],
+                options: [
+                    "A one-sided acquaintance",
+                    "A reciprocal bond",
+                    "A superficial connection",
+                    "A fleeting encounter"
+                ],
+                correctIndex: 1,
+                explanation: "\"Reciprocal\" means mutual or given and felt by both sides, making it ideal for describing healthy relationships."
+            },
+            {
+                id: 15,
+                skill: "Tone & Support",
+                scenario: "Writing a letter to a friend who is facing peer pressure to skip school.",
+                question: "Which closing line is most encouraging and supportive?",
+                shortLabels: ["Don't be stupid, say no", "Whatever happens, your choice", "True friends won't compromise values", "Tell me if discipline catches you"],
+                options: [
+                    "Don't be stupid, just say no to them.",
+                    "Whatever happens, it’s your own choice to make.",
+                    "Remember that true friends will never ask you to compromise your values—I’m always in your corner if you need someone to talk to.",
+                    "Let me know if you get caught by the discipline teacher."
+                ],
+                correctIndex: 2,
+                explanation: "It reinforces positive values while reassuring the friend of unconditional emotional support."
+            }
+        ];
+
+        /* ==========================================================================
+           2. CHAMPIONSHIP LEADERBOARD STORAGE (Pre-populated Form 5 Drivers)
+           ========================================================================== */
+        const GP_STORAGE_KEY = 'grand_prix_ink_f5_standings_v1';
+
+        const DEFAULT_DRIVERS = [
+            { username: "Aina_5S1", team: "5 Sains 1", color: "#14b8a6", points: 1620, accuracy: 93 },
+            { username: "Marcus_GP", team: "5 Sains 2", color: "#ef4444", points: 1480, accuracy: 87 },
+            { username: "Priya_F1", team: "5 Sains 1", color: "#f97316", points: 1340, accuracy: 80 },
+            { username: "Daniel_5A1", team: "5 Akaun", color: "#3b82f6", points: 1190, accuracy: 73 },
+            { username: "Siti_Racer", team: "5 Bestari", color: "#eab308", points: 1050, accuracy: 67 },
+            { username: "Hafiz_Turbo", team: "5 Sains 2", color: "#ef4444", points: 910, accuracy: 60 },
+            { username: "Chloe_Apex", team: "5 Kemanusiaan", color: "#14b8a6", points: 780, accuracy: 53 }
+        ];
+
+        function getStandings() {
+            try {
+                const raw = localStorage.getItem(GP_STORAGE_KEY);
+                if (!raw) {
+                    localStorage.setItem(GP_STORAGE_KEY, JSON.stringify(DEFAULT_DRIVERS));
+                    return [...DEFAULT_DRIVERS];
+                }
+                return JSON.parse(raw);
+            } catch (e) {
+                return [...DEFAULT_DRIVERS];
+            }
+        }
+
+        function saveDriverScore(driverRecord) {
+            let standings = getStandings();
+            const existingIndex = standings.findIndex(
+                d => d.username.toLowerCase() === driverRecord.username.toLowerCase()
+            );
+            if (existingIndex !== -1) {
+                if (driverRecord.points >= standings[existingIndex].points) {
+                    standings[existingIndex] = driverRecord;
+                }
+            } else {
+                standings.push(driverRecord);
+            }
+            standings.sort((a, b) => b.points - a.points || b.accuracy - a.accuracy);
+            try {
+                localStorage.setItem(GP_STORAGE_KEY, JSON.stringify(standings));
+            } catch (e) {
+                // Ignore storage quota errors
+            }
+            return standings;
+        }
+
+        /* ==========================================================================
+           3. WEB AUDIO SYNTHESIZER (Engine Rev, Nitro Chime & Tire Screech)
+           ========================================================================== */
+        let audioEnabled = true;
+        let audioCtx = null;
+
+        function ensureAudioCtx() {
+            if (!audioCtx) {
+                const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+                if (AudioContextClass) audioCtx = new AudioContextClass();
+            }
+            if (audioCtx && audioCtx.state === 'suspended') {
+                audioCtx.resume();
+            }
+        }
+
+        function playRaceSound(type) {
+            if (!audioEnabled) return;
+            try {
+                ensureAudioCtx();
+                if (!audioCtx) return;
+                const now = audioCtx.currentTime;
+
+                if (type === 'steer') {
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'triangle';
+                    osc.frequency.setValueAtTime(240, now);
+                    osc.frequency.exponentialRampToValueAtTime(340, now + 0.07);
+                    gain.gain.setValueAtTime(0.08, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.08);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.08);
+                } else if (type === 'correct') {
+                    // Nitro engine rev + victory arpeggio
+                    const notes = [523.25, 659.25, 783.99, 1046.5];
+                    notes.forEach((freq, i) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'sawtooth';
+                        osc.frequency.setValueAtTime(freq, now + i * 0.06);
+                        gain.gain.setValueAtTime(0.09, now + i * 0.06);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.06 + 0.22);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now + i * 0.06);
+                        osc.stop(now + i * 0.06 + 0.24);
+                    });
+                } else if (type === 'incorrect') {
+                    // Tire screech / low buzzer
+                    const osc = audioCtx.createOscillator();
+                    const gain = audioCtx.createGain();
+                    osc.type = 'sawtooth';
+                    osc.frequency.setValueAtTime(210, now);
+                    osc.frequency.linearRampToValueAtTime(95, now + 0.35);
+                    gain.gain.setValueAtTime(0.14, now);
+                    gain.gain.exponentialRampToValueAtTime(0.001, now + 0.38);
+                    osc.connect(gain);
+                    gain.connect(audioCtx.destination);
+                    osc.start(now);
+                    osc.stop(now + 0.4);
+                } else if (type === 'finish') {
+                    const fanfare = [523.25, 659.25, 783.99, 1046.5, 783.99, 1046.5];
+                    fanfare.forEach((freq, i) => {
+                        const osc = audioCtx.createOscillator();
+                        const gain = audioCtx.createGain();
+                        osc.type = 'triangle';
+                        osc.frequency.setValueAtTime(freq, now + i * 0.1);
+                        gain.gain.setValueAtTime(0.12, now + i * 0.1);
+                        gain.gain.exponentialRampToValueAtTime(0.001, now + i * 0.1 + 0.28);
+                        osc.connect(gain);
+                        gain.connect(audioCtx.destination);
+                        osc.start(now + i * 0.1);
+                        osc.stop(now + i * 0.1 + 0.3);
+                    });
+                }
+            } catch (e) {
+                // Fail silently if blocked
+            }
+        }
+function toggleAudio() {
+            audioEnabled = !audioEnabled;
+            document.getElementById('audioOnIcon').classList.toggle('hidden', !audioEnabled);
+            document.getElementById('audioOffIcon').classList.toggle('hidden', audioEnabled);
+        }
+
+        /* ==========================================================================
+           4. GAME STATE & MONOPOSTO 2.5D ROAD RENDERER
+           ========================================================================== */
+        const raceState = {
+            driverName: "",
+            team: "5 Sains 1",
+            carColor: "#ef4444",
+            carAccent: "#991b1b",
+            lapIndex: 0,
+            points: 0,
+            correctCount: 0,
+            streak: 0,
+            maxStreak: 0,
+            currentLane: 1, // 0 = A, 1 = B, 2 = C, 3 = D
+            visualLaneX: 1, // Smoothly interpolated lane position
+            gateZ: 1.0,     // 1.0 = horizon, 0.0 = car impact line
+            roadScroll: 0,
+            isRacing: false,
+            readMode: false,
+            nitroTimer: 0,
+            shakeTimer: 0,
+            sparks: [],
+            answersLog: []
+        };
+
+        const LANE_LETTERS = ['A', 'B', 'C', 'D'];
+        const LANE_COLORS = ['#ef4444', '#3b82f6', '#10b981', '#eab308'];
+
+        let canvas = null;
+        let ctx = null;
+        let lastTimestamp = 0;
+
+        function selectLivery(btn) {
+            document.querySelectorAll('.livery-opt').forEach(el => {
+                el.classList.remove('border-red-500', 'bg-red-500/20');
+                el.classList.add('border-slate-700', 'bg-slate-900/70');
+            });
+            btn.classList.remove('border-slate-700', 'bg-slate-900/70');
+            btn.classList.add('border-red-500', 'bg-red-500/20');
+            raceState.carColor = btn.dataset.color;
+            raceState.carAccent = btn.dataset.accent;
+        }
+
+        function renderPaddockTop5() {
+            const top5 = getStandings().slice(0, 5);
+            const medals = ["🥇", "🥈", "🥉", "4️⃣", "5️⃣"];
+            const container = document.getElementById('paddockTop5List');
+            container.innerHTML = top5.map((d, idx) => `
+                <div class="p-2.5 rounded-xl bg-slate-900/90 border border-slate-800 flex flex-col items-center text-center">
+                    <div class="flex items-center gap-1 mb-0.5">
+                        <span class="text-xs">${medals[idx]}</span>
+                        <span class="w-2.5 h-2.5 rounded-full" style="background:${d.color || '#ef4444'}"></span>
+                    </div>
+                    <span class="font-bold text-white text-xs truncate w-full">${escapeHTML(d.username)}</span>
+                    <span class="font-racing text-[11px] font-bold text-amber-400">${d.points} PTS</span>
+                </div>
+            `).join('');
+        }
+
+        function startRace(e) {
+            e.preventDefault();
+            const rawName = document.getElementById('driverNameInput').value.trim();
+            const errBox = document.getElementById('loginErrorBox');
+
+            if (!rawName) {
+                errBox.classList.remove('hidden');
+                document.getElementById('driverNameInput').focus();
+                return;
+            }
+            errBox.classList.add('hidden');
+            ensureAudioCtx();
+
+            raceState.driverName = rawName;
+            raceState.team = document.getElementById('teamSelect').value;
+            raceState.lapIndex = 0;
+            raceState.points = 0;
+            raceState.correctCount = 0;
+            raceState.streak = 0;
+            raceState.maxStreak = 0;
+            raceState.currentLane = 1;
+            raceState.visualLaneX = 1;
+            raceState.answersLog = [];
+            raceState.readMode = false;
+
+            // Update HUD badges
+            document.getElementById('hudCarDot').style.backgroundColor = raceState.carColor;
+            document.getElementById('hudDriverName').textContent = raceState.driverName.toUpperCase();
+            document.getElementById('hudTeamBadge').textContent = raceState.team;
+
+            // Switch Screens
+            document.getElementById('paddockScreen').classList.add('hidden');
+            document.getElementById('podiumScreen').classList.add('hidden');
+            document.getElementById('raceScreen').classList.remove('hidden');
+
+            resizeCanvas();
+            setupLap(0);
+        }
+
+        function setupLap(index) {
+            const task = WRITING_GATES[index];
+            raceState.lapIndex = index;
+            raceState.gateZ = 1.0; // Start far down the straight
+            raceState.isRacing = true;
+            raceState.readMode = false;
+            updateReadModeUI();
+
+            // Update Telemetry HUD
+            document.getElementById('hudSkillBadge').textContent = task.skill;
+            document.getElementById('hudLapText').textContent = `${index + 1}/${WRITING_GATES.length}`;
+            document.getElementById('hudStreakText').textContent = raceState.streak;
+            document.getElementById('hudPointsText').textContent = raceState.points;
+            document.getElementById('raceScenarioText').textContent = `📻 ${task.scenario}`;
+            document.getElementById('raceQuestionText').textContent = task.question;
+
+            // Render 4 Lane Cards (Clicking a card steers directly into that lane!)
+            const grid = document.getElementById('laneLegendGrid');
+            grid.innerHTML = task.options.map((optText, idx) => `
+                <button type="button" onclick="setTargetLane(${idx})" id="laneCard_${idx}"
+                    class="lane-card text-left p-2.5 rounded-xl flex items-start gap-2.5 cursor-pointer">
+                    <span class="w-6 h-6 rounded-lg font-racing font-black text-xs flex items-center justify-center shrink-0 text-slate-950"
+                        style="background:${LANE_COLORS[idx]}">
+                        ${LANE_LETTERS[idx]}
+                    </span>
+                    <span class="text-xs text-slate-100 font-medium leading-snug line-clamp-3">
+                        ${escapeHTML(optText)}
+                    </span>
+                </button>
+            `).join('');
+
+            highlightActiveLaneUI();
+        }
+
+        function setTargetLane(laneIdx) {
+            if (!raceState.isRacing) return;
+            const clamped = Math.max(0, Math.min(3, laneIdx));
+            if (clamped !== raceState.currentLane) {
+                raceState.currentLane = clamped;
+                playRaceSound('steer');
+                highlightActiveLaneUI();
+            }
+        }
+
+        function steerLeft() {
+            setTargetLane(raceState.currentLane - 1);
+        }
+
+        function steerRight() {
+            setTargetLane(raceState.currentLane + 1);
+        }
+
+        function highlightActiveLaneUI() {
+            for (let i = 0; i < 4; i++) {
+                const card = document.getElementById(`laneCard_${i}`);
+                if (card) {
+                    card.classList.toggle('lane-card-active', i === raceState.currentLane);
+                }
+            }
+            document.getElementById('hudCurrentLane').textContent = `LANE ${LANE_LETTERS[raceState.currentLane]}`;
+            document.getElementById('hudCurrentLane').style.color = LANE_COLORS[raceState.currentLane];
+        }
+
+        function toggleReadMode() {
+            if (!raceState.isRacing) return;
+            raceState.readMode = !raceState.readMode;
+            updateReadModeUI();
+        }
+
+        function updateReadModeUI() {
+            const overlay = document.getElementById('readModeOverlay');
+            const btnText = document.getElementById('readModeText');
+            const btnIcon = document.getElementById('readModeIcon');
+            if (raceState.readMode) {
+                overlay.classList.remove('hidden');
+                btnText.textContent = "RESUME";
+                btnIcon.textContent = "▶️";
+                document.getElementById('hudSpeedKmh').textContent = "0 KM/H (BRAKE)";
+            } else {
+                overlay.classList.add('hidden');
+                btnText.textContent = "BRAKE / READ";
+                btnIcon.textContent = "⏸️";
+            }
+        }
+
+        function triggerNitroCommit() {
+            if (!raceState.isRacing) return;
+            if (raceState.readMode) {
+                raceState.readMode = false;
+                updateReadModeUI();
+            }
+            // Rapidly accelerate the car straight through the selected lane gate
+            raceState.nitroTimer = 0.5;
+            raceState.gateZ = Math.min(raceState.gateZ, 0.14);
+        }
+
+        /* ==========================================================================
+           5. GATE COLLISION & PIT WALL TELEMETRY FEEDBACK
+           ========================================================================== */
+        function handleGatePass() {
+            raceState.isRacing = false;
+            const task = WRITING_GATES[raceState.lapIndex];
+            const chosenLane = raceState.currentLane;
+            const isCorrect = chosenLane === task.correctIndex;
+
+            raceState.answersLog.push({
+                questionId: task.id,
+                chosenLane,
+                isCorrect
+            });
+
+            const pitCard = document.getElementById('pitWallCard');
+            const statusIcon = document.getElementById('pitStatusIcon');
+            const statusTitle = document.getElementById('pitStatusTitle');
+            const pointsPill = document.getElementById('pitPointsPill');
+
+            if (isCorrect) {
+                raceState.correctCount++;
+                raceState.streak++;
+                if (raceState.streak > raceState.maxStreak) raceState.maxStreak = raceState.streak;
+                const bonus = Math.min((raceState.streak - 1) * 15, 45);
+                const earned = 100 + bonus;
+                raceState.points += earned;
+                raceState.nitroTimer = 1.2;
+
+                playRaceSound('correct');
+
+                pitCard.className = "w-full max-w-2xl rounded-3xl p-5 sm:p-7 border-2 border-emerald-400 bg-gradient-to-b from-emerald-950/95 to-slate-950/98 shadow-2xl animate-slide-up max-h-[92vh] overflow-y-auto";
+                statusIcon.className = "w-11 h-11 rounded-2xl bg-emerald-500 flex items-center justify-center font-racing font-black text-2xl text-slate-950 shadow-lg";
+                statusIcon.textContent = "✓";
+                statusTitle.textContent = raceState.streak >= 3 ? `NITRO BOOST! (${raceState.streak}x STREAK)` : "CORRECT GATE!";
+                pointsPill.className = "px-3.5 py-1.5 rounded-xl bg-emerald-500 text-slate-950 font-racing font-black text-sm sm:text-base shadow";
+                pointsPill.textContent = `+${earned} PTS`;
+            } else {
+                raceState.streak = 0;
+                raceState.shakeTimer = 0.6;
+                spawnCrashSparks();
+                playRaceSound('incorrect');
+
+                pitCard.className = "w-full max-w-2xl rounded-3xl p-5 sm:p-7 border-2 border-red-500 bg-gradient-to-b from-red-950/95 to-slate-950/98 shadow-2xl animate-slide-up max-h-[92vh] overflow-y-auto";
+                statusIcon.className = "w-11 h-11 rounded-2xl bg-red-600 flex items-center justify-center font-racing font-black text-2xl text-white shadow-lg";
+                statusIcon.textContent = "✕";
+                statusTitle.textContent = "OFF-TRACK! INCORRECT GATE";
+                pointsPill.className = "px-3.5 py-1.5 rounded-xl bg-red-600 text-white font-racing font-black text-sm sm:text-base shadow";
+                pointsPill.textContent = "+0 PTS";
+            }
+
+            // Update HUD points immediately
+            document.getElementById('hudPointsText').textContent = raceState.points;
+            document.getElementById('hudStreakText').textContent = raceState.streak;
+
+            // Populate Player Choice vs Exact Correct Answer
+            document.getElementById('playerChoiceText').textContent =
+                `Lane [${LANE_LETTERS[chosenLane]}] — ${task.options[chosenLane]}`;
+            document.getElementById('exactCorrectText').textContent =
+                `Lane [${LANE_LETTERS[task.correctIndex]}] — ${task.options[task.correctIndex]}`;
+            document.getElementById('pitExplanationText').textContent = task.explanation;
+
+            // Reset Gemini Engineer Box
+            const engBtn = document.getElementById('askGeminiEngineerBtn');
+            engBtn.classList.remove('hidden');
+            engBtn.disabled = false;
+            document.getElementById('geminiEngineerLoading').classList.add('hidden');
+            document.getElementById('geminiEngineerBox').classList.add('hidden');
+            document.getElementById('geminiEngineerText').innerHTML = '';
+
+            // Set Next Button Text
+            const isFinalLap = raceState.lapIndex === WRITING_GATES.length - 1;
+            document.getElementById('driveNextLapLabel').textContent = isFinalLap
+                ? "CROSS FINISH LINE (VIEW PODIUM)"
+                : "DRIVE NEXT LAP (NEXT QUESTION)";
+
+            document.getElementById('pitWallModal').classList.remove('hidden');
+        }
+
+        function resumeNextLap() {
+            document.getElementById('pitWallModal').classList.add('hidden');
+            if (raceState.lapIndex < WRITING_GATES.length - 1) {
+                setupLap(raceState.lapIndex + 1);
+            } else {
+                finishGrandPrix();
+            }
+        }
+
+        /* ==========================================================================
+           6. GEMINI API INTEGRATION: ASK GEMINI RACE ENGINEER
+           ========================================================================== */
+        async function askGeminiRaceEngineer() {
+            const task = WRITING_GATES[raceState.lapIndex];
+            const btn = document.getElementById('askGeminiEngineerBtn');
+            const loading = document.getElementById('geminiEngineerLoading');
+            const box = document.getElementById('geminiEngineerBox');
+            const textEl = document.getElementById('geminiEngineerText');
+
+            btn.disabled = true;
+            btn.classList.add('hidden');
+            loading.classList.remove('hidden');
+
+            const systemPrompt = "You are a sharp, encouraging Formula 1 Race Engineer coaching a Malaysian Form 5 (SPM) student on English Writing (Personal Relationships). Keep your radio message brief: 2 crisp sentences explaining the SPM writing tip plus 1 brand-new example sentence they can use in their exam.";
+            const userQuery = `Skill: ${task.skill}. Scenario: ${task.scenario}. Question: ${task.question}. Correct Answer: ${task.options[task.correctIndex]}. Give me a quick radio tip and a fresh example sentence.`;
+
+            const apiKey = "";
+            const apiUrl = `https://generativelanguage.googleapis.com/v1beta/models/gemini-3-flash-preview:generateContent?key=${apiKey}`;
+
+            const payload = {
+                contents: [{ parts: [{ text: userQuery }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] }
+            };
+
+            let delay = 1000;
+            let reply = "";
+
+            for (let attempt = 0; attempt < 3; attempt++) {
+                try {
+                    const res = await fetch(apiUrl, {
+                        method: 'POST',
+                        headers: { 'Content-Type': 'application/json' },
+                        body: JSON.stringify(payload)
+                    });
+                    if (!res.ok) throw new Error('Gemini API error');
+                    const data = await res.json();
+                    const candidateText = data.candidates?.[0]?.content?.parts?.[0]?.text;
+                    if (candidateText) {
+                        reply = candidateText;
+                        break;
+                    }
+                } catch (err) {
+                    if (attempt < 2) {
+                        await new Promise(r => setTimeout(r, delay));
+                        delay *= 2;
+                    }
+                }
+            }
+
+            loading.classList.add('hidden');
+
+            if (!reply) {
+                reply = `Copy that, driver! For ${task.skill}, always match your tone and vocabulary to your reader. Example: "Taking time to listen without interrupting shows genuine respect for our friendship."`;
+            }
+
+            const formatted = escapeHTML(reply)
+                .replace(/\*\*(.*?)\*\*/g, '<strong class="text-white">$1</strong>')
+                .replace(/\n/g, '<br>');
+
+            textEl.innerHTML = formatted;
+            box.classList.remove('hidden');
+        }
+
+        /* ==========================================================================
+           7. POST-RACE PODIUM & CHAMPIONSHIP STANDINGS
+           ========================================================================== */
+        function finishGrandPrix() {
+            playRaceSound('finish');
+            const accuracy = Math.round((raceState.correctCount / WRITING_GATES.length) * 100);
+
+            let rankBadge = "ROOKIE TEST DRIVER";
+            if (accuracy >= 85) rankBadge = "SPM A+ WORLD CHAMPION";
+            else if (accuracy >= 65) rankBadge = "PODIUM CONTENDER";
+            else if (accuracy >= 45) rankBadge = "POINTS FINISHER";
+
+            const updatedStandings = saveDriverScore({
+                username: raceState.driverName,
+                team: raceState.team,
+                color: raceState.carColor,
+                points: raceState.points,
+                accuracy: accuracy
+            });
+
+            const gridPos = updatedStandings.findIndex(
+                d => d.username.toLowerCase() === raceState.driverName.toLowerCase()
+            );
+
+            document.getElementById('podiumTitleBadge').textContent = rankBadge;
+            document.getElementById('podiumDriverName').textContent = raceState.driverName.toUpperCase();
+            document.getElementById('finalPointsVal').textContent = raceState.points;
+            document.getElementById('finalAccuracyVal').textContent = `${accuracy}%`;
+            document.getElementById('finalRankVal').textContent = `P${gridPos + 1}`;
+            document.getElementById('finalStreakVal').textContent = `${raceState.maxStreak}🔥`;
+
+            renderStandingsRows('podiumLeaderboardBody', updatedStandings, raceState.driverName);
+
+            document.getElementById('raceScreen').classList.add('hidden');
+            document.getElementById('podiumScreen').classList.remove('hidden');
+        }
+
+        function renderStandingsRows(tbodyId, standings, highlightName = "") {
+            const tbody = document.getElementById(tbodyId);
+            const medals = ["🥇", "🥈", "🥉"];
+
+            tbody.innerHTML = standings.map((d, idx) => {
+                const isMe = highlightName && d.username.toLowerCase() === highlightName.toLowerCase();
+                const rowBg = isMe ? "bg-red-950/50 text-white font-semibold" : "hover:bg-slate-800/50 text-slate-300";
+                const posLabel = idx < 3 ? `<span class="text-base">${medals[idx]}</span>` : `<span class="font-racing font-bold text-slate-400">P${idx + 1}</span>`;
+
+                return `
+                    <tr class="${rowBg}">
+                        <td class="py-2.5 px-4">${posLabel}</td>
+                        <td class="py-2.5 px-4">
+                            <div class="flex items-center gap-2">
+                                <span class="w-3 h-3 rounded-full shrink-0" style="background:${d.color || '#ef4444'}"></span>
+                                <div>
+                                    <div class="flex items-center gap-1.5">
+                                        <span class="font-bold text-white">${escapeHTML(d.username)}</span>
+                                        ${isMe ? '<span class="px-1.5 py-0.5 text-[9px] font-racing bg-red-600 text-white rounded">YOU</span>' : ''}
+                                    </div>
+                                    <span class="text-[11px] text-slate-400 block">${escapeHTML(d.team || 'Form 5')}</span>
+                                </div>
+                            </div>
+                        </td>
+                        <td class="py-2.5 px-4 ${tbodyId === 'podiumLeaderboardBody' ? 'hidden sm:table-cell' : ''}">
+                            <span class="px-2 py-0.5 rounded text-xs font-bold ${d.accuracy >= 80 ? 'bg-emerald-950 text-emerald-300 border border-emerald-700' : 'bg-slate-800 text-slate-300'}">
+                                ${d.accuracy}%
+                            </span>
+                        </td>
+                        <td class="py-2.5 px-4 text-right font-racing font-black text-amber-400">
+                            ${d.points}
+                        </td>
+                    </tr>
+                `;
+            }).join('');
+        }
+function openLeaderboardModal() {
+            renderStandingsRows('modalLeaderboardBody', getStandings(), raceState.driverName);
+            document.getElementById('leaderboardModal').classList.remove('hidden');
+        }
+
+        function closeLeaderboardModal() {
+            document.getElementById('leaderboardModal').classList.add('hidden');
+        }
+
+        function openReviewModal() {
+            const container = document.getElementById('reviewListContainer');
+            container.innerHTML = WRITING_GATES.map((task, idx) => {
+                const log = raceState.answersLog[idx];
+                const chosen = log ? log.chosenLane : -1;
+                const isOk = log ? log.isCorrect : false;
+
+                return `
+                    <div class="p-4 rounded-2xl border ${isOk ? 'bg-emerald-950/40 border-emerald-700/60' : 'bg-red-950/40 border-red-700/60'}">
+                        <div class="flex items-center justify-between gap-2 mb-1.5">
+                            <span class="font-racing text-[11px] text-slate-400">LAP ${idx + 1} • ${escapeHTML(task.skill)}</span>
+                            <span class="font-racing text-[11px] font-bold px-2.5 py-0.5 rounded-full ${isOk ? 'bg-emerald-500/20 text-emerald-300' : 'bg-red-500/20 text-red-300'}">
+                                ${isOk ? '✓ CORRECT' : '✕ INCORRECT'}
+                            </span>
+                        </div>
+                        <p class="font-bold text-white text-sm mb-2">${escapeHTML(task.question)}</p>
+                        ${!isOk && chosen >= 0 ? `
+                            <p class="text-xs text-red-300 mb-1">
+                                <strong>Your Lane:</strong> [${LANE_LETTERS[chosen]}] ${escapeHTML(task.options[chosen])}
+                            </p>
+                        ` : ''}
+                        <p class="text-xs text-emerald-300 mb-2">
+                            <strong>Correct Lane:</strong> [${LANE_LETTERS[task.correctIndex]}] ${escapeHTML(task.options[task.correctIndex])}
+                        </p>
+                        <p class="text-xs text-slate-300 bg-slate-900/80 p-2.5 rounded-xl border border-slate-800">
+                            ${escapeHTML(task.explanation)}
+                        </p>
+                    </div>
+                `;
+            }).join('');
+
+            document.getElementById('reviewModal').classList.remove('hidden');
+        }
+
+        function closeReviewModal() {
+            document.getElementById('reviewModal').classList.add('hidden');
+        }
+
+        function raceAgainSameDriver() {
+            raceState.lapIndex = 0;
+            raceState.points = 0;
+            raceState.correctCount = 0;
+            raceState.streak = 0;
+            raceState.maxStreak = 0;
+            raceState.currentLane = 1;
+            raceState.visualLaneX = 1;
+            raceState.answersLog = [];
+
+            document.getElementById('podiumScreen').classList.add('hidden');
+            document.getElementById('raceScreen').classList.remove('hidden');
+            resizeCanvas();
+            setupLap(0);
+        }
+
+        function returnToPaddock() {
+            raceState.isRacing = false;
+            renderPaddockTop5();
+            document.getElementById('podiumScreen').classList.add('hidden');
+            document.getElementById('raceScreen').classList.add('hidden');
+            document.getElementById('paddockScreen').classList.remove('hidden');
+        }
+
+        /* ==========================================================================
+           8. PSEUDO-3D MONOPOSTO TRACK & FORMULA CAR RENDERING LOOP
+           ========================================================================== */
+        function resizeCanvas() {
+            if (!canvas) canvas = document.getElementById('raceCanvas');
+            if (!canvas) return;
+            const rect = canvas.parentElement.getBoundingClientRect();
+            canvas.width = rect.width;
+            canvas.height = rect.height;
+            ctx = canvas.getContext('2d');
+        }
+
+        function spawnCrashSparks() {
+            if (!canvas) return;
+            const cx = canvas.width * 0.5;
+            const cy = canvas.height * 0.78;
+            for (let i = 0; i < 28; i++) {
+                raceState.sparks.push({
+                    x: cx + (Math.random() - 0.5) * 60,
+                    y: cy,
+                    vx: (Math.random() - 0.5) * 14,
+                    vy: -Math.random() * 10 - 2,
+                    life: 1.0
+                });
+            }
+        }
+
+        function updateAndDrawLoop(timestamp) {
+            if (!lastTimestamp) lastTimestamp = timestamp;
+            const dt = Math.min((timestamp - lastTimestamp) / 1000, 0.05);
+            lastTimestamp = timestamp;
+
+            if (canvas && ctx && !document.getElementById('raceScreen').classList.contains('hidden')) {
+                // Smooth lateral steering interpolation
+                raceState.visualLaneX += (raceState.currentLane - raceState.visualLaneX) * Math.min(1, dt * 14);
+
+                if (raceState.nitroTimer > 0) raceState.nitroTimer -= dt;
+                if (raceState.shakeTimer > 0) raceState.shakeTimer -= dt;
+
+                // Advance car down track & approach holographic gate
+                if (raceState.isRacing && !raceState.readMode) {
+                    const baseSpeed = raceState.nitroTimer > 0 ? 0.34 : 0.072; // Gives comfortable reading time (~13s per gate) + instant Nitro commit button
+                    raceState.gateZ -= baseSpeed * dt;
+                    raceState.roadScroll = (raceState.roadScroll + (raceState.nitroTimer > 0 ? 3.8 : 1.4) * dt) % 1;
+
+                    const displayKmh = raceState.nitroTimer > 0 ? 342 : Math.round(278 + Math.sin(timestamp * 0.008) * 6);
+                    document.getElementById('hudSpeedKmh').textContent = `${displayKmh} KM/H`;
+
+                    if (raceState.gateZ <= 0.11) {
+                        raceState.gateZ = 0.11;
+                        handleGatePass();
+                    }
+                }
+
+                renderTrackScene(dt);
+            }
+
+            requestAnimationFrame(updateAndDrawLoop);
+        }
+
+        function renderTrackScene(dt) {
+            const w = canvas.width;
+            const h = canvas.height;
+            const horizonY = h * 0.34;
+
+            ctx.save();
+            if (raceState.shakeTimer > 0) {
+                const mag = raceState.shakeTimer * 14;
+                ctx.translate((Math.random() - 0.5) * mag, (Math.random() - 0.5) * mag);
+            }
+
+            // 1. Twilight Grand Prix Sky Gradient
+            const skyGrad = ctx.createLinearGradient(0, 0, 0, horizonY);
+            skyGrad.addColorStop(0, '#090d16');
+            skyGrad.addColorStop(0.6, '#1e1b4b');
+            skyGrad.addColorStop(1, '#312e81');
+            ctx.fillStyle = skyGrad;
+            ctx.fillRect(0, 0, w, horizonY);
+
+            // Distant Stadium Floodlights & Grandstand Silhouette
+            ctx.fillStyle = '#0f172a';
+            ctx.fillRect(0, horizonY - 24, w, 24);
+            for (let i = 1; i <= 6; i++) {
+                const lx = (w / 7) * i;
+                ctx.fillStyle = 'rgba(224, 242, 254, 0.85)';
+                ctx.beginPath();
+                ctx.arc(lx, horizonY - 28, 3.5, 0, Math.PI * 2);
+                ctx.fill();
+                // Light glow cone
+                const glow = ctx.createRadialGradient(lx, horizonY - 28, 1, lx, horizonY - 28, 38);
+                glow.addColorStop(0, 'rgba(56, 189, 248, 0.28)');
+                glow.addColorStop(1, 'rgba(56, 189, 248, 0)');
+                ctx.fillStyle = glow;
+                ctx.beginPath();
+                ctx.arc(lx, horizonY - 28, 38, 0, Math.PI * 2);
+                ctx.fill();
+            }
+
+            // 2. Grass / Circuit Runoff Ground
+            const groundGrad = ctx.createLinearGradient(0, horizonY, 0, h);
+            groundGrad.addColorStop(0, '#064e3b');
+            groundGrad.addColorStop(1, '#022c22');
+            ctx.fillStyle = groundGrad;
+            ctx.fillRect(0, horizonY, w, h - horizonY);
+
+            // 3. Perspective 4-Lane Asphalt Road & Red/White FIA Curbs
+            const topRoadHalf = w * 0.13;
+            const botRoadHalf = w * 0.45;
+            const centerX = w * 0.5;
+
+            const slices = 36;
+            for (let s = 0; s < slices; s++) {
+                const t1 = s / slices;
+                const t2 = (s + 1) / slices;
+                const y1 = horizonY + Math.pow(t1, 1.45) * (h - horizonY);
+                const y2 = horizonY + Math.pow(t2, 1.45) * (h - horizonY);
+
+                const halfW1 = topRoadHalf + Math.pow(t1, 1.25) * (botRoadHalf - topRoadHalf);
+                const halfW2 = topRoadHalf + Math.pow(t2, 1.25) * (botRoadHalf - topRoadHalf);
+
+                const stripePhase = Math.floor((t1 * 12 - raceState.roadScroll * 12) + 100) % 2 === 0;
+
+                // FIA Red/White Curbs
+                const curbW1 = halfW1 * 0.08;
+                const curbW2 = halfW2 * 0.08;
+                ctx.fillStyle = stripePhase ? '#ef4444' : '#f8fafc';
+                ctx.beginPath();
+                ctx.moveTo(centerX - halfW1 - curbW1, y1);
+                ctx.lineTo(centerX + halfW1 + curbW1, y1);
+                ctx.lineTo(centerX + halfW2 + curbW2, y2);
+                ctx.lineTo(centerX - halfW2 - curbW2, y2);
+                ctx.closePath();
+                ctx.fill();
+
+                // Asphalt surface
+                ctx.fillStyle = stripePhase ? '#1e293b' : '#172033';
+                ctx.beginPath();
+                ctx.moveTo(centerX - halfW1, y1);
+                ctx.lineTo(centerX + halfW1, y1);
+                ctx.lineTo(centerX + halfW2, y2);
+                ctx.lineTo(centerX - halfW2, y2);
+                ctx.closePath();
+                ctx.fill();
+
+                // 3 Internal Lane Dividers (creating 4 distinct lanes: A, B, C, D)
+                if (stripePhase) {
+                    ctx.strokeStyle = 'rgba(248, 250, 252, 0.45)';
+                    ctx.lineWidth = Math.max(1, t2 * 3);
+                    for (let laneDiv = -1; laneDiv <= 1; laneDiv++) {
+                        const xTop = centerX + (laneDiv * 0.5) * halfW1;
+                        const xBot = centerX + (laneDiv * 0.5) * halfW2;
+                        ctx.beginPath();
+                        ctx.moveTo(xTop, y1);
+                        ctx.lineTo(xBot, y2);
+                        ctx.stroke();
+                    }
+                }
+            }
+
+            // 4. Overhead Holographic Answer Gates (A, B, C, D) across the 4 lanes
+            const task = WRITING_GATES[raceState.lapIndex];
+            if (task) {
+                const persp = Math.pow(1 - raceState.gateZ, 1.45);
+                const gateY = horizonY + persp * (h - horizonY);
+                const gateHalfW = topRoadHalf + Math.pow(1 - raceState.gateZ, 1.25) * (botRoadHalf - topRoadHalf);
+                const gateHeight = Math.max(24, persp * 95);
+                const laneWidth = (gateHalfW * 2) / 4;
+
+                // Overhead Gantry Truss Bar
+                ctx.fillStyle = '#334155';
+                ctx.fillRect(centerX - gateHalfW - 6, gateY - gateHeight - 6, gateHalfW * 2 + 12, 6);
+
+                for (let i = 0; i < 4; i++) {
+                    const lx = centerX - gateHalfW + i * laneWidth;
+                    const isTargeted = i === raceState.currentLane;
+
+                    // Holographic Gate Portal Fill
+                    ctx.fillStyle = isTargeted
+                        ? 'rgba(56, 189, 248, 0.36)'
+                        : 'rgba(15, 23, 42, 0.55)';
+                    ctx.fillRect(lx + 2, gateY - gateHeight, laneWidth - 4, gateHeight);
+
+                    // Gate Border
+                    ctx.strokeStyle = isTargeted ? '#38bdf8' : LANE_COLORS[i];
+                    ctx.lineWidth = isTargeted ? 3 : 1.5;
+                    ctx.strokeRect(lx + 2, gateY - gateHeight, laneWidth - 4, gateHeight);
+
+                    // Gate Letter Badge (A, B, C, D)
+                    const fontSize = Math.max(11, Math.round(persp * 26));
+                    ctx.font = `900 ${fontSize}px Orbitron, sans-serif`;
+                    ctx.textAlign = 'center';
+                    ctx.fillStyle = isTargeted ? '#ffffff' : LANE_COLORS[i];
+                    ctx.fillText(LANE_LETTERS[i], lx + laneWidth * 0.5, gateY - gateHeight * 0.45);
+
+                    // Short Option Preview Label when close enough to read clearly
+                    if (persp > 0.25 && task.shortLabels) {
+                        const subSize = Math.max(8, Math.round(persp * 11));
+                        ctx.font = `700 ${subSize}px Inter, sans-serif`;
+                        ctx.fillStyle = '#f8fafc';
+                        ctx.fillText(task.shortLabels[i], lx + laneWidth * 0.5, gateY - gateHeight * 0.16);
+                    }
+                }
+            }
+
+            // 5. Monoposto Formula Single-Seater Race Car (Chase View)
+            const carY = h * 0.84;
+            const carRoadHalf = topRoadHalf + Math.pow(0.84, 1.25) * (botRoadHalf - topRoadHalf);
+            const laneOffsetNormalized = (raceState.visualLaneX - 1.5) / 2; // -0.75, -0.25, +0.25, +0.75
+            const carX = centerX + laneOffsetNormalized * (carRoadHalf * 1.9);
+            const steerTilt = (raceState.currentLane - raceState.visualLaneX) * 0.14;
+
+            drawMonopostoCar(ctx, carX, carY, steerTilt);
+
+            // 6. Crash / Spark Particles
+            for (let i = raceState.sparks.length - 1; i >= 0; i--) {
+                const sp = raceState.sparks[i];
+                sp.x += sp.vx;
+                sp.y += sp.vy;
+                sp.vy += 0.45;
+                sp.life -= dt * 2.2;
+                if (sp.life <= 0) {
+                    raceState.sparks.splice(i, 1);
+                } else {
+                    ctx.fillStyle = `rgba(251, 191, 36, ${sp.life})`;
+                    ctx.fillRect(sp.x, sp.y, 4, 4);
+                }
+            }
+
+            ctx.restore();
+        }
+
+        function drawMonopostoCar(ctx, x, y, tiltAngle) {
+            ctx.save();
+            ctx.translate(x, y);
+            ctx.rotate(tiltAngle);
+
+            // Ground Shadow
+            ctx.fillStyle = 'rgba(0, 0, 0, 0.55)';
+            ctx.beginPath();
+            ctx.ellipse(0, 18, 46, 12, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Rear Wide Slick Tires
+            ctx.fillStyle = '#0f172a';
+            ctx.fillRect(-42, -4, 16, 26);
+            ctx.fillRect(26, -4, 16, 26);
+            // Tire green/red sidewall stripes
+            ctx.fillStyle = '#ef4444';
+            ctx.fillRect(-40, 2, 2, 14);
+            ctx.fillRect(38, 2, 2, 14);
+
+            // Front Open-Wheel Tires
+            ctx.fillStyle = '#0f172a';
+            ctx.fillRect(-35, -34, 12, 18);
+            ctx.fillRect(23, -34, 12, 18);
+
+            // Front Aerodynamic Wing
+            ctx.fillStyle = raceState.carAccent;
+            ctx.beginPath();
+            ctx.moveTo(-40, -36);
+            ctx.lineTo(40, -36);
+            ctx.lineTo(34, -43);
+            ctx.lineTo(-34, -43);
+            ctx.closePath();
+            ctx.fill();
+
+            // Main Monoposto Chassis & Sidepods
+            ctx.fillStyle = raceState.carColor;
+            ctx.beginPath();
+            ctx.moveTo(-8, -44);  // Nose tip left
+            ctx.lineTo(8, -44);   // Nose tip right
+            ctx.lineTo(24, -10);  // Right sidepod
+            ctx.lineTo(22, 14);   // Right engine cover
+            ctx.lineTo(-22, 14);  // Left engine cover
+            ctx.lineTo(-24, -10); // Left sidepod
+            ctx.closePath();
+            ctx.fill();
+  // Center Racing Stripe
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.85)';
+            ctx.fillRect(-2.5, -42, 5, 48);
+
+            // Cockpit & Halo Protection Bar
+            ctx.fillStyle = '#090d16';
+            ctx.beginPath();
+            ctx.ellipse(0, -14, 8, 12, 0, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Driver Helmet
+            ctx.fillStyle = '#38bdf8';
+            ctx.beginPath();
+            ctx.arc(0, -13, 5.5, 0, Math.PI * 2);
+            ctx.fill();
+
+            // Halo Y-frame
+            ctx.strokeStyle = '#cbd5e1';
+            ctx.lineWidth = 2.5;
+            ctx.beginPath();
+            ctx.moveTo(-7, -11);
+            ctx.quadraticCurveTo(0, -24, 7, -11);
+            ctx.stroke();
+
+            // Rear DRS Wing
+            ctx.fillStyle = raceState.carAccent;
+            ctx.fillRect(-30, 8, 60, 10);
+            ctx.fillStyle = '#f8fafc';
+            ctx.fillRect(-28, 10, 56, 2.5);
+
+            // Exhaust Flame / Rain Light
+            if (raceState.nitroTimer > 0) {
+                const flameLen = 18 + Math.random() * 14;
+                const flameGrad = ctx.createLinearGradient(0, 18, 0, 18 + flameLen);
+                flameGrad.addColorStop(0, '#38bdf8');
+                flameGrad.addColorStop(0.5, '#f59e0b');
+                flameGrad.addColorStop(1, 'rgba(239, 68, 68, 0)');
+                ctx.fillStyle = flameGrad;
+                ctx.beginPath();
+                ctx.moveTo(-6, 18);
+                ctx.lineTo(6, 18);
+                ctx.lineTo(0, 18 + flameLen);
+                ctx.closePath();
+                ctx.fill();
+            } else {
+                // Blinking FIA Red Rain Light
+                ctx.fillStyle = Math.floor(Date.now() / 220) % 2 === 0 ? '#ef4444' : '#7f1d1d';
+                ctx.fillRect(-3, 17, 6, 4);
+            }
+
+            ctx.restore();
+        }
+
+        /* ==========================================================================
+           9. KEYBOARD & CANVAS TAP STEERING CONTROLS
+           ========================================================================== */
+        window.addEventListener('keydown', (e) => {
+            if (document.getElementById('raceScreen').classList.contains('hidden')) return;
+            if (!document.getElementById('pitWallModal').classList.contains('hidden')) {
+                if (e.key === 'Enter' || e.key === ' ') {
+                    e.preventDefault();
+                    resumeNextLap();
+                }
+                return;
+            }
+
+            if (e.key === 'ArrowLeft' || e.key === 'a' || e.key === 'A') {
+                e.preventDefault();
+                steerLeft();
+            } else if (e.key === 'ArrowRight' || e.key === 'd' || e.key === 'D') {
+                e.preventDefault();
+                steerRight();
+            } else if (e.key === '1') {
+                setTargetLane(0);
+            } else if (e.key === '2') {
+                setTargetLane(1);
+            } else if (e.key === '3') {
+                setTargetLane(2);
+            } else if (e.key === '4') {
+                setTargetLane(3);
+            } else if (e.key === ' ' || e.key === 'ArrowUp' || e.key === 'w' || e.key === 'W') {
+                e.preventDefault();
+                triggerNitroCommit();
+            }
+        });
+
+        function setupCanvasTouchControls() {
+            const c = document.getElementById('raceCanvas');
+            c.addEventListener('click', (e) => {
+                if (!raceState.isRacing) return;
+                const rect = c.getBoundingClientRect();
+                const relX = (e.clientX - rect.left) / rect.width;
+                const clickedLane = Math.min(3, Math.max(0, Math.floor(relX * 4)));
+                setTargetLane(clickedLane);
+            });
+        }
+
+        function escapeHTML(str) {
+         const div = document.createElement('div');
+            div.textContent = str;
+            return div.innerHTML;
+        }
+
+        window.addEventListener('resize', resizeCanvas);
+
+        window.onload = function () {
+            renderPaddockTop5();
+            resizeCanvas();
+            setupCanvasTouchControls();
+            requestAnimationFrame(updateAndDrawLoop);
+        };
+    </script>
+</body>
+</html>
